@@ -1,0 +1,49 @@
+{
+  "appTitle": "Davi Severo Santana - Portfólio",
+  "navigationHome": "Início",
+  "navigationAbout": "Sobre",
+  "navigationSkills": "Habilidades",
+  "navigationProjects": "Projetos",
+  "navigationContact": "Contato",
+  
+  "heroTitle": "Engenheiro de Software Mobile",
+  "heroSubtitle": "Flutter • React Native • Integração Backend",
+  "heroDescription": "Desenvolvedor mobile experiente especializado em aplicações de grande escala, gerenciamento de estado (BLoC/Provider/GetX), integrações com APIs e testes automatizados com Patrol/Jenkins.",
+  "heroCurrentRole": "Atualmente na Serasa Experian",
+  
+  "aboutTitle": "Quem Sou Eu",
+  "aboutDescription": "Sou Davi Severo Santana, um Engenheiro de Software Mobile apaixonado com expertise em desenvolvimento Flutter. Me especializo em criar aplicações mobile de alta performance que servem milhões de usuários, implementando soluções robustas de gerenciamento de estado e garantindo qualidade através de estratégias abrangentes de teste.",
+  
+  "skillsTitle": "O Que Eu Faço",
+  "skillsSubtitle": "Tecnologias e expertise",
+  "skillFlutter": "Desenvolvimento Flutter",
+  "skillFlutterDesc": "Apps mobile multiplataforma com gerenciamento avançado de estado",
+  "skillReactNative": "React Native",
+  "skillReactNativeDesc": "Desenvolvimento mobile nativo para iOS e Android",
+  "skillBackend": "Integração Backend",
+  "skillBackendDesc": "Integração com APIs, dados em tempo real e serviços na nuvem",
+  "skillTesting": "Testes Automatizados",
+  "skillTestingDesc": "Testes unitários, de widget e integração com Patrol",
+  "skillStateManagement": "Gerenciamento de Estado",
+  "skillStateManagementDesc": "Padrões BLoC, Provider, GetX e Redux",
+  "skillCI": "CI/CD",
+  "skillCIDesc": "Jenkins, GitHub Actions e deploy automatizado",
+  
+  "projectsTitle": "O Que Eu Já Fiz",
+  "projectsSubtitle": "Projetos e aplicações em destaque",
+  "projectFintech": "Aplicação Fintech",
+  "projectFintechDesc": "Aplicação financeira de grande escala servindo milhões de usuários com gerenciamento complexo de estado e sincronização de dados em tempo real.",
+  "projectEcommerce": "Plataforma E-commerce",
+  "projectEcommerceDesc": "Experiência completa de compras com integração de pagamento, gerenciamento de estoque e funcionalidade avançada de busca.",
+  "projectHealthcare": "Solução Healthcare",
+  "projectHealthcareDesc": "Sistema de consultas médicas com recursos de telemedicina, registros de pacientes e gerenciamento de prescrições.",
+  
+  "contactTitle": "Vamos Nos Conectar",
+  "contactSubtitle": "Disponível para novas oportunidades",
+  "contactEmail": "E-mail",
+  "contactLinkedIn": "LinkedIn",
+  "contactGitHub": "GitHub",
+  
+  "toggleTheme": "Alternar tema",
+  "toggleLanguage": "Mudar idioma"
+}

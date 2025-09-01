@@ -1,0 +1,49 @@
+{
+  "appTitle": "Davi Severo Santana - Portfolio",
+  "navigationHome": "Home",
+  "navigationAbout": "About",
+  "navigationSkills": "Skills",
+  "navigationProjects": "Projects",
+  "navigationContact": "Contact",
+  
+  "heroTitle": "Mobile Software Engineer",
+  "heroSubtitle": "Flutter • React Native • Backend Integration",
+  "heroDescription": "Experienced mobile developer specializing in large-scale applications, state management (BLoC/Provider/GetX), API integrations, and automated testing with Patrol/Jenkins.",
+  "heroCurrentRole": "Currently at Serasa Experian",
+  
+  "aboutTitle": "Who I Am",
+  "aboutDescription": "I'm Davi Severo Santana, a passionate Mobile Software Engineer with expertise in Flutter development. I specialize in creating high-performance mobile applications that serve millions of users, implementing robust state management solutions, and ensuring quality through comprehensive testing strategies.",
+  
+  "skillsTitle": "What I Do",
+  "skillsSubtitle": "Technologies and expertise",
+  "skillFlutter": "Flutter Development",
+  "skillFlutterDesc": "Cross-platform mobile apps with advanced state management",
+  "skillReactNative": "React Native",
+  "skillReactNativeDesc": "Native mobile development for iOS and Android",
+  "skillBackend": "Backend Integration",
+  "skillBackendDesc": "API integration, real-time data, and cloud services",
+  "skillTesting": "Automated Testing",
+  "skillTestingDesc": "Unit, widget, and integration tests with Patrol",
+  "skillStateManagement": "State Management",
+  "skillStateManagementDesc": "BLoC, Provider, GetX, and Redux patterns",
+  "skillCI": "CI/CD",
+  "skillCIDesc": "Jenkins, GitHub Actions, and automated deployment",
+  
+  "projectsTitle": "What I've Built",
+  "projectsSubtitle": "Featured projects and applications",
+  "projectFintech": "Fintech Application",
+  "projectFintechDesc": "Large-scale financial application serving millions of users with complex state management and real-time data synchronization.",
+  "projectEcommerce": "E-commerce Platform",
+  "projectEcommerceDesc": "Complete shopping experience with payment integration, inventory management, and advanced search functionality.",
+  "projectHealthcare": "Healthcare Solution",
+  "projectHealthcareDesc": "Medical appointment system with telemedicine features, patient records, and prescription management.",
+  
+  "contactTitle": "Let's Connect",
+  "contactSubtitle": "Available for new opportunities",
+  "contactEmail": "Email",
+  "contactLinkedIn": "LinkedIn",
+  "contactGitHub": "GitHub",
+  
+  "toggleTheme": "Toggle theme",
+  "toggleLanguage": "Change language"
+}
